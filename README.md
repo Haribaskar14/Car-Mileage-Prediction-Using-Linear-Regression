@@ -1,30 +1,65 @@
-# Car Mileage Prediction Dashboard
+# 🚗 Car Mileage Prediction Using Linear Regression
 
-An interactive Streamlit dashboard that predicts a vehicle's fuel efficiency (**MPG – Miles Per Gallon**) using a Scikit-learn **Linear Regression** model trained automatically on `auto-mpg.csv`.
+A Machine Learning project that predicts car fuel efficiency (MPG – Miles Per Gallon) using the **Linear Regression** algorithm. Developed using Python and Streamlit with an interactive dashboard for mileage prediction.
 
-## Project Structure
+## 🛠️ Technologies Used
+- Python
+- Pandas & NumPy
+- Scikit-learn
+- Streamlit
+- Matplotlib
 
-- `app.py` — Streamlit frontend with an Antigravity dark theme (obsidian slate, electric indigo, and luminous cyan accents) and sidebar navigation across all four sections.
-- `model.py` — Backend data-loading, preprocessing (`horsepower` numeric coercion & missing value removal), 80/20 train-test split (`random_state=42`), Linear Regression training, and prediction functions.
-- `.streamlit/config.toml` — Custom Antigravity dark theme configuration.
-- `requirements.txt` — Python package dependencies.
-- `auto-mpg.csv` — Dataset file (must be placed in the project root directory; loaded automatically on startup).
+## 📊 Dataset
+**Auto MPG Dataset**
 
-## Dashboard Sections
+Input Features:
+- Cylinders
+- Displacement
+- Horsepower
+- Weight
 
-1. **Dashboard Overview** — Project summary, dataset record count, feature count, selected ML algorithm, and interactive dataset preview.
-2. **Exploratory Data Analysis** — Descriptive statistics, column schema, feature/target distribution charts, and correlation heatmap.
-3. **Model Performance** — Training R², Testing R², Mean Absolute Error (MAE), Actual vs. Predicted MPG scatter plot with ideal reference line, and learned model coefficients.
-4. **Car Mileage Prediction** — Interactive 7-feature prediction form (`cylinders`, `displacement`, `horsepower`, `weight`, `acceleration`, `model year`, `origin`) with a **Predict MPG** button and real-time result card.
+Target Variable:
+- **MPG (Miles Per Gallon)**
 
-## Running Locally
+## ⚙️ Machine Learning Workflow
+1. Dataset loading and preprocessing.
+2. Handling missing values.
+3. Feature selection.
+4. Train-test splitting.
+5. Linear Regression model training.
+6. Model evaluation using R² Score and MAE.
+7. Car mileage prediction.
 
-1. Place `auto-mpg.csv` in the project directory (`d:\intern_project\auto-mpg.csv`).
-2. Install dependencies (if not already installed):
-   ```bash
-   pip install -r requirements.txt
-   ```
-3. Launch the Streamlit app:
-   ```bash
-   streamlit run app.py
-   ```
+## 📂 Project Structure
+```text
+Car-Mileage-Prediction/
+├── app.py
+├── model.py
+├── auto-mpg.csv
+├── requirements.txt
+├── README.md
+└── .gitignore
+```
+
+## 🚀 Run Locally
+
+Install dependencies:
+
+```bash
+pip install -r requirements.txt
+```
+
+Run the application:
+
+```bash
+streamlit run app.py
+```
+
+## 👨‍💻 Developer
+**Hari Baskar**
+
+GitHub: [Haribaskar14](https://github.com/Haribaskar14)
+
+---
+
+⭐ Feel free to explore the project and share your feedback!
